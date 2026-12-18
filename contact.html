@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact | My Portfolio</title><link rel="stylesheet" href="css/style.css"><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script defer src="js/script.js"></script></head>
+<body><header class="site-header"><a class="brand" href="index.html">My<span>Portfolio</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button><nav><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a class="active" href="contact.html">Contact</a></nav></header>
+<main class="page narrow"><div class="page-heading"><p class="eyebrow">GET IN TOUCH</p><h1>Contact Me</h1><p>Use the form below to prepare a message.</p></div>
+<form id="contactForm" class="content-card form-card"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+<label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+<label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="Enter subject" required>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+<button class="btn" type="submit">Validate Message</button><p id="formStatus" role="status" aria-live="polite"></p><p class="muted small">Demo form: it validates input in your browser but does not send or store messages.</p></form></main>
+<footer>© <span id="year"></span> [Your Name]. All rights reserved.</footer></body></html>
